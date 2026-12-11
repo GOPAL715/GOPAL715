@@ -66,6 +66,14 @@ More: [Library Management System](https://github.com/GOPAL715/Library-Management
 
 **Data and AI:** Python, scikit-learn, CatBoost, Pandas, NumPy, Matplotlib, Flask, LLM APIs
 
+## GitHub stats
+
+<div align="center">
+  <a href="https://gopal-gudipati-portfolio.vercel.app/">
+    <img alt="Gopal Gudipati's GitHub statistics and top languages, generated daily by GitHub Actions" src="https://raw.githubusercontent.com/GOPAL715/GOPAL715/main/assets/stats.svg" />
+  </a>
+</div>
+
 ## Connect with me
 
 [![Email](https://img.shields.io/badge/Email-gopalgudipati8%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gopalgudipati8@gmail.com)
