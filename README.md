@@ -28,7 +28,7 @@ Backend Developer with an M.Tech in Computer Science (GITAM, GPA 8.1), currently
 ### Cyber-Heist: Server-Authoritative Multiplayer Puzzle Game
 A cyberpunk browser game where puzzles are generated server-side and answers are never stored or sent, they are re-derived from a seed. JWT auth with rotating refresh cookies, progression, boss encounters, WebSocket duels and weekly tournaments.
 `Java` `Spring Boot` `React 19` `PostgreSQL` `Flyway` `WebSockets`
-[Live Demo](https://cyber-heist-nine.vercel.app) · [Code](https://github.com/GOPAL715/Cyber-Heist) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=cyber-heist) · [Play the teaser](https://gopal-gudipati-portfolio.vercel.app/#play)
+[Live Demo](https://cyber-heist-nine.vercel.app) · [Code](https://github.com/GOPAL715/Cyber-Heist) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=cyber-heist) · [Deep Dive](https://gopal-gudipati-portfolio.vercel.app/writing-puzzle-engine.html) · [Play the teaser](https://gopal-gudipati-portfolio.vercel.app/#play)
 
 ### StayNest: Full-Stack Property Rental Platform
 Airbnb-style rental platform with separate customer and admin/host applications. Role-based workflows for Guests, Hosts, Property Managers and Admins, secured with JWT and Spring Security.
@@ -38,7 +38,7 @@ Airbnb-style rental platform with separate customer and admin/host applications.
 ### Smart Todo: Production Task Management App
 Task platform with recurring tasks, sharing, calendar and timezone-aware analytics. Reminders fire server-side every minute via a pg_cron scheduler (in-app, email, optional Web Push), backed by Supabase PostgreSQL with row-level security and 628 automated tests.
 `React 18` `TypeScript` `Supabase` `PostgreSQL` `PWA` `Vitest`
-[Live Demo](https://smart-todo-murex.vercel.app) · [Code](https://github.com/GOPAL715/Smart-Todo) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=smart-todo)
+[Live Demo](https://smart-todo-murex.vercel.app) · [Code](https://github.com/GOPAL715/Smart-Todo) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=smart-todo) · [Deep Dive](https://gopal-gudipati-portfolio.vercel.app/writing-db-scheduler.html)
 
 ### AI FitTrack: Fitness & Nutrition Platform
 Set-level workout and item-level nutrition tracking with an AI photo food scanner, a backend-only AI Coach, Fitbit sync and JWT auth.
