@@ -43,7 +43,7 @@ Task platform with recurring tasks, sharing, calendar and timezone-aware analyti
 ### AI FitTrack: Fitness & Nutrition Platform
 Set-level workout and item-level nutrition tracking with an AI photo food scanner, a backend-only AI Coach, Fitbit sync and JWT auth.
 `React` `TypeScript` `Spring Boot` `PostgreSQL` `Flyway` `PWA`
-[Live Demo](https://fitness-tracker-sepia-nine.vercel.app) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=fittrack) · Private repository
+[Live Demo](https://fitness-tracker-sepia-nine.vercel.app) · [Code](https://github.com/GOPAL715/Fitness-Tracker) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=fittrack)
 
 ### Smart Air Pollution Detector
 Flask web app predicting air-pollution levels with machine learning. Logistic Regression, Random Forest, Decision Tree and CatBoost compared after preprocessing, outlier handling and feature selection, achieving 92%+ accuracy.
