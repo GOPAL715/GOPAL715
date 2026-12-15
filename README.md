@@ -13,7 +13,7 @@
 
 </div>
 
-Backend Developer with an M.Tech in Computer Science (GITAM, GPA 8.1), currently a Software Developer Intern at **Leadrat Real Estate CRM** working on an enterprise CRM with Java, Spring Boot, React, TypeScript and PostgreSQL. I build secure REST APIs, server-authoritative systems, and full-stack products, and I am open to Backend Developer opportunities (Remote, Hybrid, On-site).
+Backend Developer with an M.Tech in Computer Science, currently a Software Developer Intern at **Leadrat Real Estate CRM** working on an enterprise CRM with Java, Spring Boot, React, TypeScript and PostgreSQL. I build secure REST APIs, server-authoritative systems, and full-stack products, and I am open to Backend Developer opportunities (Remote, Hybrid, On-site).
 
 ## About
 
