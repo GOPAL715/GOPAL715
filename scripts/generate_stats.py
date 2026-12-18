@@ -24,6 +24,7 @@ LANG_COLORS = {
     "HTML": "#e34c26", "CSS": "#a074c4", "Python": "#3572a5",
     "Shell": "#89e051", "Vue": "#41b883", "SCSS": "#c6538c",
 }
+FONT = "Segoe UI, Helvetica, Arial, sans-serif"
 
 
 def fetch_json(url):
@@ -56,7 +57,6 @@ def main():
         page += 1
 
     own = [r for r in repos if not r.get("fork")]
-    stars = sum(r.get("stargazers_count", 0) for r in own)
     latest = max(own, key=lambda r: r["pushed_at"])
 
     lang_bytes = {}
@@ -81,22 +81,22 @@ def main():
     ]
 
     parts = []
-    parts.append('<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-label="GitHub statistics for Gopal Gudipati">')
-    parts.append(f'<rect x="1" y="1" width="638" height="238" rx="12" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>')
-    parts.append(f'<text x="24" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="{ACCENT}">Gopal Gudipati: GitHub stats</text>')
-    parts.append(f'<line x1="300" y1="58" x2="300" y2="216" stroke="{BORDER}" stroke-width="1"/>')
+    parts.append('<svg xmlns="http://www.w3.org/2000/svg" width="660" height="264" viewBox="0 0 660 264" role="img" aria-label="GitHub statistics for Gopal Gudipati">')
+    parts.append(f'<rect x="1" y="1" width="658" height="262" rx="12" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>')
+    parts.append(f'<text x="24" y="38" font-family="{FONT}" font-size="17" font-weight="700" fill="{ACCENT}">Gopal Gudipati: GitHub stats</text>')
+    parts.append(f'<line x1="330" y1="58" x2="330" y2="248" stroke="{BORDER}" stroke-width="1"/>')
 
-    y = 80
+    # Left column: stacked label/value rows so long values (repo names, dates)
+    # can never cross the divider into the languages panel.
+    y = 74
     for label, value in rows:
-        parts.append(
-            f'<text x="24" y="{y}" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">'
-            f'<tspan fill="{MUTED}">{escape(label)}: </tspan>'
-            f'<tspan fill="{TEXT}" font-weight="600">{escape(value)}</tspan></text>'
-        )
-        y += 34
+        parts.append(f'<text x="24" y="{y}" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="1" fill="{MUTED}">{escape(label.upper())}</text>')
+        parts.append(f'<text x="24" y="{y + 20}" font-family="{FONT}" font-size="14.5" font-weight="600" fill="{TEXT}">{escape(value)}</text>')
+        y += 38
 
-    parts.append(f'<text x="324" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="{TEAL}">TOP LANGUAGES</text>')
-    bar_x, bar_w = 324, 264
+    # Right column: language bar (normalized to the top-6 total) + legend.
+    parts.append(f'<text x="354" y="72" font-family="{FONT}" font-size="12" font-weight="700" letter-spacing="1" fill="{TEAL}">TOP LANGUAGES</text>')
+    bar_x, bar_w = 354, 282
     top_total = sum(size for _, size in top_langs) or 1
     widths = [max(4, round(bar_w * size / top_total)) for _, size in top_langs]
     if widths:
@@ -106,27 +106,28 @@ def main():
         if seg_w <= 0:
             continue
         color = LANG_COLORS.get(name, "#8b949e")
-        parts.append(f'<rect x="{cursor}" y="76" width="{seg_w}" height="12" fill="{color}"/>')
+        parts.append(f'<rect x="{cursor}" y="84" width="{seg_w}" height="12" fill="{color}"/>')
         cursor += seg_w
-    # rounded feel: cover square joins with bg-colored gaps is fine at this size
 
-    ly = 112
+    ly = 124
     for idx, (name, size) in enumerate(top_langs):
-        col_x = 324 if idx < 3 else 460
+        col_x = 354 if idx < 3 else 502
         row_y = ly + (idx % 3) * 30
         pct = round(100 * size / total_lang, 1)
         color = LANG_COLORS.get(name, "#8b949e")
         parts.append(f'<circle cx="{col_x + 5}" cy="{row_y - 4}" r="5" fill="{color}"/>')
         parts.append(
-            f'<text x="{col_x + 16}" y="{row_y}" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="{TEXT}">'
+            f'<text x="{col_x + 16}" y="{row_y}" font-family="{FONT}" font-size="12.5" fill="{TEXT}">'
             f'{escape(name)} <tspan fill="{MUTED}">{pct}%</tspan></text>'
         )
 
+    parts.append(f'<text x="354" y="232" font-family="{FONT}" font-size="10.5" fill="{MUTED}">Generated daily by GitHub Actions</text>')
     parts.append("</svg>")
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(parts), encoding="utf-8")
     print(f"wrote {OUT}")
-    print("repos:", len(own), "stars:", stars, "top:", top_langs[:3])
+    print("repos:", len(own), "live demos:", live_demos, "top:", top_langs[:3])
 
 
 if __name__ == "__main__":
