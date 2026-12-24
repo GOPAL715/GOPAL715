@@ -2,7 +2,9 @@
 
 # Hi, I'm Gopal Gudipati
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&center=true&vCenter=true&width=600&lines=Backend+Developer;Java+%C2%B7+Spring+Boot+%C2%B7+REST+APIs;Building+reliable+backend+systems)](https://gopal-gudipati-portfolio.vercel.app/)
+![Backend Developer](https://img.shields.io/badge/Backend_Developer-1F6FEB?style=flat-square)
+
+*Java · Spring Boot · REST APIs · Building reliable backend systems*
 
 ![Open to work](https://img.shields.io/badge/Open%20to-Backend%20Developer%20roles-3ec6a7?style=flat-square)
 
