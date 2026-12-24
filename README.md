@@ -4,8 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&center=true&vCenter=true&width=600&lines=Software+Developer;Building+Ideas+into+Real-World+Products;Creating+Secure+and+Reliable+Applications;Exploring+AI+and+Intelligent+Solutions)](https://gopal-gudipati-portfolio.vercel.app/)
 
-![Open to work](https://img.shields.io/badge/Open%20to-Backend%20Developer%20roles-3ec6a7?style=flat-square)
-
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
